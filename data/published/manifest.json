@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "datasetVersion": "2026-11-23.144456",
-  "generatedAt": "2026-11-23T14:44:56.946756+00:00",
+  "datasetVersion": "2026-12-14.205815",
+  "generatedAt": "2026-12-14T20:58:15.815022+00:00",
   "questions": {
     "url": "questions.json",
-    "sha256": "ac5c9939fbce68bcb5091f1fe946a75bccbfb59d74fbab135c9b7a6d80792720",
+    "sha256": "75a094ed2f531985a0686383e3b1d14ad32729f75d859838dd62380fefbe747f",
     "count": 460,
     "generalCount": 300,
     "stateCount": 160
@@ -17,5 +17,5 @@
     "pdfSha256": "edd3ed5e56a35241b6cc61aa0630482dc9e64498db508a7d6892ccee2ec707a9",
     "onlineTestcenterUrl": "https://oet.bamf.de/ords/oetut/f?p=534:1:0"
   },
-  "lastCheckedAt": "2026-11-23T14:44:57Z"
+  "lastCheckedAt": "2026-12-14T20:58:16Z"
 }
